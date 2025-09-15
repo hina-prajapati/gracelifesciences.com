@@ -51,7 +51,7 @@ a.navbar-brand.align-items-center {
 }
 
 #slider {
-  background-image: url("../images/YouTube Banner - Science Simplified Explore and Discover.png");
+  background-image: url("../images/home_banner.png");
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
@@ -59,7 +59,7 @@ a.navbar-brand.align-items-center {
   margin-top: 58px;
 }
 .hero-wrap-2 {
-  background-image: url("../images/YouTube Banner - Science Simplified Explore and Discover.png");
+  background-image: url("../images/home_banner.png");
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
